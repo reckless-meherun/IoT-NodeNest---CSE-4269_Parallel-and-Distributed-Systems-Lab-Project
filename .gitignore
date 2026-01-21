@@ -1,0 +1,30 @@
+# Build artifacts
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+compile_commands.json
+*.o
+*.a
+*.so
+*.out
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Node (frontend later)
+node_modules/
+frontend/node_modules/
+dist/
+build/
+
+# Python venv (if you add later)
+.venv/
+__pycache__/
+*.pyc
