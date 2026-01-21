@@ -1,4 +1,4 @@
-# PDS DHT Project (from scratch)
+# IoT NodeNest (PDS Project)
 
 ## Build (C++)
 ```bash
