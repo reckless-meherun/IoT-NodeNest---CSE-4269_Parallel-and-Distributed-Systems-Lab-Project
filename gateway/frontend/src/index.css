@@ -1,0 +1,185 @@
+/* Claude-ish light theme (single mode) */
+
+:root {
+  /* Paper + ink */
+  --bg: #faf9f7;
+  --panel: #ffffff;
+  --text: #1f1f1f;
+  --muted: #6f6a63;
+
+  /* Warm borders */
+  --border: #e8e1d8;
+
+  /* Accent (Claude-y coral) */
+  --accent: #d97757;
+  --accent-weak: #f3d5ca;
+
+  /* Inline code */
+  --code-bg: #f3eee8;
+  --code-text: #6b2f1f;
+
+  /* Shadows */
+  --shadow: 0 10px 30px rgba(20, 18, 16, 0.06);
+  --shadow-sm: 0 6px 18px rgba(20, 18, 16, 0.06);
+
+  /* Radius */
+  --r-lg: 18px;
+  --r-md: 12px;
+}
+
+/* Make layout predictable */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+
+  /* “Claude-ish” serif */
+  font-family: "Source Serif 4", ui-serif, Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  line-height: 1.55;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100%;
+}
+
+/* Links */
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Selection highlight */
+::selection {
+  background: var(--accent-weak);
+}
+
+/* Headings: big, comfy, serif */
+h1,
+h2,
+h3 {
+  margin: 0.2em 0 0.5em;
+  letter-spacing: -0.01em;
+}
+h1 {
+  font-size: 44px;
+  line-height: 1.08;
+}
+h2 {
+  font-size: 30px;
+  line-height: 1.15;
+}
+h3 {
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+/* Paragraphs */
+p {
+  margin: 0 0 1em;
+  color: var(--text);
+}
+
+/* Muted text helper */
+.muted {
+  color: var(--muted);
+}
+
+/* Panels / cards */
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Inputs + buttons (Claude-like soft UI) */
+input,
+select,
+textarea {
+  font: inherit;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 12px 14px;
+  outline: none;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: rgba(217, 119, 87, 0.55);
+  box-shadow: 0 0 0 4px rgba(217, 119, 87, 0.14);
+}
+
+button {
+  font: inherit;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  border-radius: 14px;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+button:hover {
+  border-color: rgba(217, 119, 87, 0.45);
+}
+button.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+button.primary:hover {
+  filter: brightness(0.98);
+}
+
+/* Inline code chips (your screenshot’s red-ish pill vibe) */
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+  font-size: 0.95em;
+  background: var(--code-bg);
+  color: var(--code-text);
+  padding: 0.18em 0.38em;
+  border-radius: 10px;
+  border: 1px solid rgba(232, 225, 216, 0.9);
+}
+
+/* Code blocks */
+pre {
+  margin: 0.8em 0;
+  padding: 14px 16px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: auto;
+}
+pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: var(--text);
+}
+.logo{
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  border-radius: 0px; /* remove if you want sharp corners */
+}

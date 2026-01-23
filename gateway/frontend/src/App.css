@@ -1,0 +1,211 @@
+.page {
+  min-height: 100vh;
+  background: #fbfaf7;
+  color: #1f1f1f;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 24px;
+  border-bottom: 1px solid #e8e3dc;
+  background: #fbfaf7;
+}
+
+.brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.logoDot {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #d97757;
+  box-shadow: 0 6px 18px rgba(217, 119, 87, 0.25);
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #6b655d;
+}
+
+.status {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.pill {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  border: 1px solid #e8e3dc;
+  background: #fff;
+}
+
+.pill.ok { color: #1b7f4b; }
+.pill.bad { color: #b42318; }
+
+.select {
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid #e8e3dc;
+  background: #fff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+  padding: 18px 24px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e8e3dc;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 12px 30px rgba(31, 31, 31, 0.04);
+}
+
+.card h2 {
+  margin: 0 0 6px 0;
+  font-size: 18px;
+}
+
+.muted {
+  color: #6b655d;
+  font-size: 13px;
+  margin: 0 0 12px 0;
+}
+
+.formRow {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+label {
+  font-size: 13px;
+  color: #3f3a33;
+}
+
+input, select, textarea {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #e8e3dc;
+  background: #fff;
+  font-size: 14px;
+}
+
+textarea {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+button {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #e8e3dc;
+  background: #fff;
+  cursor: pointer;
+}
+
+button.primary {
+  background: #d97757;
+  border-color: #d97757;
+  color: #fff;
+}
+
+.result {
+  margin-top: 12px;
+  border-top: 1px solid #eee7df;
+  padding-top: 12px;
+}
+
+.resultHeader {
+  font-size: 13px;
+  color: #6b655d;
+  margin-bottom: 8px;
+}
+
+pre {
+  margin: 0;
+  padding: 12px;
+  border-radius: 12px;
+  background: #fbfaf7;
+  border: 1px solid #eee7df;
+  overflow: auto;
+  font-size: 12px;
+}
+
+.mini {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.events {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.event {
+  border: 1px solid #eee7df;
+  background: #fbfaf7;
+  border-radius: 14px;
+  padding: 10px 12px;
+}
+
+.eventTop {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.tag {
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid #e8e3dc;
+  background: #fff;
+}
+
+.tag.put { color: #8a3d2a; }
+.tag.get { color: #1b7f4b; }
+.tag.lookup { color: #3b5ccc; }
+
+.eventMsg {
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+.hop {
+  font-size: 12px;
+  color: #3f3a33;
+}
+
+@media (max-width: 1100px) {
+  .grid { grid-template-columns: 1fr; }
+}
