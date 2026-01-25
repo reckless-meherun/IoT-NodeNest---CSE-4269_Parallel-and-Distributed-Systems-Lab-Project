@@ -1,0 +1,5 @@
+node up | id=150 | grpc=0.0.0.0:50054 | m=8
+pred=90 succ=200
+finger: [0]=200 [1]=200 [2]=200 [3]=200 [4]=200 [5]=200 [6]=10 [7]=30 
+[REPLICA] stored key=light-6 at node 150
+[REPLICA] stored key=light-6 at node 150

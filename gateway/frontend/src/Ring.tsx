@@ -150,7 +150,7 @@ export function Ring({
       </svg>
 
       <div style={{ fontSize: 12, color: "#6b655d", textAlign: "center" }}>
-        Chord ring (demo)
+        Ring of the Servers
         {hopPath.length > 0 && (
           <div style={{ marginTop: 4 }}>
             Route:{" "}

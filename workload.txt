@@ -1,0 +1,6 @@
+# IoT registration workload
+put lock-10 {"type":"Door Lock","location":"Lab-4","temp":90}
+get lock-10
+lookup lock-10
+put thermo-7 {"type":"Thermo","location":"Lab-2","temp":37}
+get thermo-7
